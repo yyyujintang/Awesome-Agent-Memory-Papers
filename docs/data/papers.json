@@ -2040,6 +2040,25 @@
         ]
       },
       "blog_url": "https://jenny-blog-eight.vercel.app/posts/gated-memory-policy"
+    },
+    {
+      "id": "tickcua-a-real-time-computer-use-agent-with-0-2m-parameters",
+      "title": "TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters",
+      "venue": "",
+      "year": 2026,
+      "date": "2026-12-28",
+      "link": "https://arxiv.org/abs/2612.44286",
+      "code": "https://huggingface.co/sungguk/TickCUA-0.2M",
+      "notes": "TickCUA Boards pairs alert sequences that end on the same screen but require different clicks.",
+      "authors": "Sungguk Cha",
+      "tags": {
+        "category": "Benchmark",
+        "benchmark_type": "GUI",
+        "storage": [],
+        "learning": [],
+        "memory_type": []
+      },
+      "blog_url": ""
     }
   ]
 }

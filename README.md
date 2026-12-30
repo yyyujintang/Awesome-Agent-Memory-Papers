@@ -1,10 +1,10 @@
 # Awesome Agent Memory Papers
 
-[![Stars](https://img.shields.io/github/stars/yyyujintang/Awesome-Agent-Memory-Papers?style=social)](https://github.com/yyyujintang/Awesome-Agent-Memory-Papers/stargazers) ![Last updated](https://img.shields.io/badge/last%20updated-2026--04--21-blue) ![Papers](https://img.shields.io/badge/papers-90-success)
+[![Stars](https://img.shields.io/github/stars/yyyujintang/Awesome-Agent-Memory-Papers?style=social)](https://github.com/yyyujintang/Awesome-Agent-Memory-Papers/stargazers) ![Last updated](https://img.shields.io/badge/last%20updated-2026--12--30-blue) ![Papers](https://img.shields.io/badge/papers-91-success)
 
 A curated list of papers on **memory for LLM / multimodal agents** — methods, benchmarks, and surveys — covering episodic, semantic, procedural, and multimodal memory, with both parametric (internal) and retrieval-based (external) storage, learned via prompting, supervised finetuning, or reinforcement learning.
 
-**90 papers** · 7 surveys · 31 benchmarks · 52 methods · last updated **2026-04-21**
+**91 papers** · 7 surveys · 32 benchmarks · 52 methods · last updated **2026-12-30**
 
 Interactive dashboard with multi-tag filtering: **<https://yyyujintang.github.io/Awesome-Agent-Memory-Papers/>**
 
@@ -17,7 +17,7 @@ Interactive dashboard with multi-tag filtering: **<https://yyyujintang.github.io
 - [Benchmarks](#benchmarks)
   - [QA-based Memory Evaluation](#qa-based-memory-evaluation) (5)
   - [Web Navigation](#web-navigation) (7)
-  - [Desktop / Mobile GUI](#desktop-mobile-gui) (6)
+  - [Desktop / Mobile GUI](#desktop-mobile-gui) (7)
   - [Embodied & Game Environments](#embodied-game-environments) (6)
   - [General Long-Horizon / Office](#general-long-horizon-office) (7)
 - [Methods](#methods)
@@ -101,6 +101,9 @@ Evaluation suites for agent memory, split by interaction mode.
 
 ### Desktop / Mobile GUI
 
+- [TickCUA: A Real-Time Computer-Use Agent with 0.2M Parameters](https://arxiv.org/abs/2612.44286)  
+  *2026-12-28* · [[code]](https://huggingface.co/sungguk/TickCUA-0.2M)  
+  `Benchmark` `GUI`
 - [Gym-Anything: Turn any Software into an Agent Environment](https://arxiv.org/abs/2604.06126)  
   *2026-04-07*  
   `Benchmark` `GUI`
